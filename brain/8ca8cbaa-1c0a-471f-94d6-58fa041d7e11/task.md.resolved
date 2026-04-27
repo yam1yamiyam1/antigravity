@@ -1,0 +1,4 @@
+- [/] Set up `.env` for SQLite
+- [ ] Implement Hardware Mock in `submit.blade.php`
+- [ ] Run `composer install` & `npm install`
+- [ ] Run `php artisan migrate`
